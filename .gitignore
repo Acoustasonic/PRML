@@ -1,0 +1,34 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments and local tooling
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Raw archives and temporary extraction
+*.zip
+*.pdf
+99_original_archives/
+_tmp_text/
+
+# Data and large generated artifacts
+data/
+**/data/
+**/celeba/celeba_filtered/
+**/*.pt
+**/*.pth
+**/*.ckpt
+**/*.npy
+!02_programming_assignments/04_kmeans/code/projection_matrix.npy
+
+# Runtime outputs
+logs/
+runs/
+outputs/
+tempCodeRunnerFile.py
